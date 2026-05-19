@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquetación con divs</title>
+        <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos_maquetacion.css">
+<link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-thin-rounded/css/uicons-thin-rounded.css'>
+<link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-thin-straight/css/uicons-thin-straight.css'></head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <!-- COLOCA TU LOGO AQUÍ -->
+                <a href="index.html">
+                    <img src="hermes-1.svg"  alt="Eres gay">
+                </a>
+            </div>
+
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fi fi-tr-museum"></i>Inicio</a></li>
+                    <li class="dropdown">
+                        <a href="#"><i class="fi fi-ts-axe-hammer"></i>Servicios ▾</a>
+                        <li><a href="index.html"><i class="fi fi-tr-architect-plan"></i>Proyectos</a></li>
+                      <li><a href="index.html"><i class="fi fi-tr-circle-phone-flip"></i>Contacto</a></li>
+                    
+                      <ul class="dropdown-content">
+                            <li><a href="#">Diseño Digital</a></li>
+                            <li><a href="#">Páginas Web</a></li>
+                            <li><a href="login.html">Mantenimiento y redes de cómputo</a></li>
+                        </ul>
+                    </li>
+                   
+
+                   
+                    <li><a href="login.html" class="btn-login">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 100px 0;">
+        <h1 style="font-size: 3rem; margin-bottom: 20px;">Hermés</h1>
+        <p style="font-size: 1.2rem; max-width: 600px;">La familia Hermès, compuesta originalmente por protestantes alemanes, se radicó en París en 1828. En 1837, Thierry Hermès (1801-1878) fundó Hermès como un taller de arneses —ubicado en el barrio Grands Boulevards de París— dedicado a abastecer a los nobles europeos. Su objetivo era fabricar las bridas y arneses forjados más finos de la industria del transporte, pero tardó varios años en crear diseños originales. La compañía ganaba elogios a comienzos de 1855, llegando a obtener el primer lugar en la Exposición de París ese año. Del mismo modo, Thierry Hermès fue premiado con la Medalla de Primera Clase en la Exposición Universal de 1867.</p>
+        
+         <section class="seccion-info">
+            
+            <!-- FILA DE 2 CUADROS (Noticias Destacadas) -->
+            <h2 class="titulo-seccion">Diseños Destacados</h2>
+            <div class="contenedor-dos">
+                <div class="cuadro cuadro-grande">
+                    <div class="imagen-placeholder"><img src="BIRKIN_desktop.webp" alt=""></div>
+                    <h3>Bolso Birkin</h3>
+                    <p>El bolso Birkin de Hermès es un icono de lujo supremo, creado en 1984 tras un encuentro entre Jane Birkin y el director de Hermès, Jean-Louis Dumas. Reconocido por su fabricación artesanal a mano (18-40 horas por bolso), exclusividad y alto precio (desde $200,000 MXN en tienda), es considerado una pieza de inversión y coleccionismo con alta demanda.</p>
+                    <a href="#" class="leer-mas">Leer más</a>
+                </div>
+                <div class="cuadro cuadro-grande">
+                    <div class="imagen-placeholder"><img src="Hermesjacket.webp" alt=""></div>
+                    <h3>Chaqueta De Cuero</h3>
+                    <p>La piel auténtica es suave y flexible.La piel natural y de alta calidad tiene una textura suave, flexible y lisa, mientras que los materiales sintéticos, en cambio, tienen mayor rigidez. Puedes comprobar si el cuero es de calidad presionando la superficie con los dedos.</p>
+                    
+                    <a href="#" class="leer-mas">Leer más</a>
+                </div>
+            </div>
+
+            <!-- FILA DE 3 CUADROS (Eventos o Info Rápida) -->
+            <h2 class="titulo-seccion">Hermés Performance</h2>
+            <div class="contenedor-tres">
+    <!-- Cuadro con Imagen -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <img src="hojales-zapatos.jpg" alt="">
+        </div>
+        <h4>Taller de Diseño</h4>
+        <p>15 de Mayo - 10:00 AM</p>
+    </div>
+
+    <!-- Cuadro con Video -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <video controls>
+                <source src="video/videoplayback (1).mp4" type="video/mp4">
+                Si no carga; Eres Puto.
+            </video>
+        </div>
+        <h4>Showroom Primavera 2026</h4>
+        <p>20 de Mayo - 04:00 PM</p>
+    </div>
+
+    <!-- Cuadro con Info Rápida (Solo texto si quieres) -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <img src="img/medium" alt="Evento">
+        </div>
+        <h4>Reunión Mensual</h4>
+        <p>30 de Mayo - 09:00 AM</p>
+    </div>
+</div>
+</section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <p>📍 Av. de los Emprendedores 404</p>
+                    <p>📞 +52 993 123 4567</p>
+                    <p>✉️ hola@tupagina.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Ubicación</h4>
+                    <p>Villahermosa, Tabasco</p>
+                    <p>México, CP 86000</p>
+                    <a href="#">Ver en Google Maps</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                        <li><a href="#">Aviso de Privacidad</a></li>
+                        <li><a href="#">Soporte al Cliente</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Nombre del alumno. Grado y grupo. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
